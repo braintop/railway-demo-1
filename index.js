@@ -19,6 +19,10 @@ app.get('/', (req, res) => {
 app.get('/api/moshe',(req,res)=>{
   res.json({message:'Hello Moshe'})
 })
+
+app.get('/api/asaf',(req,res)=>{
+  res.json({message:'Hello Asaf'})
+})
 app.get('/api/tasks', (req, res) => {
   res.json(tasks)
 })
